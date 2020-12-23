@@ -1,4 +1,6 @@
-# Initial Settings
+# APIs
+
+## Initial Settings
 
 ### web_variables.env
 ATTEST_APPID=XXXXXXXXXX.io.github.kwrsin.Exp-Attest 
@@ -10,3 +12,6 @@ TEAM_ID=XXXXXXXXXX
 JWT_KEY_ID=YYYYYYYYYY 
 
 ---
+
+## API Diagrams
+![API Design](https://github.com/kwrsin/Exp_Attest/blob/main/Exp_AttestAgent/designs/api.png)
