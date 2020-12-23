@@ -2,7 +2,7 @@
 
 ## Initial Settings
 
-### web_variables.env
+### $PorjectHome/store/web_variables.env
 ATTEST_APPID=XXXXXXXXXX.io.github.kwrsin.Exp-Attest 
 
 P8_PATH=../store/AuthKey_YYYYYYYYYY.p8 
