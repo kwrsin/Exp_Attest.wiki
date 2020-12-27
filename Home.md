@@ -13,5 +13,5 @@ JWT_KEY_ID=YYYYYYYYYY
 
 ---
 
-## API Diagrams
+## APIs Diagram
 ![API Design](https://github.com/kwrsin/Exp_Attest/blob/main/Exp_AttestAgent/designs/api.png)
